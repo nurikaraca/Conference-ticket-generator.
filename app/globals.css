@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-neutral-0: hsl(0, 0%, 100%);
+  --color-neutral-300: hsl(252, 6%, 83%);
+  --color-neutral-500: hsl(245, 15%, 58%);
+  --color-neutral-700: hsl(245, 19%, 35%);
+  --color-neutral-900: hsl(248, 70%, 10%);
+  --color-orange-500: hsl(7, 88%, 67%);
+  --color-orange-700: hsl(7, 71%, 60%);
+  --font-mono: var(--font-inconsolata), monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.gradient-text {
+  background: linear-gradient(
+    to right,
+    hsl(7, 86%, 67%) 10%,
+    hsl(0, 0%, 100%) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.app-shell {
+  background: url("/images/background-mobile.png") no-repeat center center / cover;
+}
+
+.ticket-card {
+  aspect-ratio: 16 / 9;
+  background: url("/images/pattern-ticket.svg") no-repeat center center / contain;
+}
+
+.ticket-number {
+  writing-mode: vertical-rl;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    background-image: url("/images/background-tablet.png");
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (min-width: 1024px) {
+  .app-shell {
+    background-image: url("/images/background-desktop.png");
+  }
 }
