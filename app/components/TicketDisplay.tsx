@@ -24,14 +24,14 @@ export default function TicketDisplay({ data }: TicketDisplayProps) {
         </p>
       </header>
 
-      <article className="ticket-card relative mx-auto grid max-w-[500px] grid-cols-[1fr_auto] overflow-hidden rounded-lg p-4">
-        <div className="flex min-w-0 flex-col">
-          <div className="mb-1 flex items-center gap-3 text-[1.5rem] font-bold leading-none md:text-[2.25rem]">
-            <Image src="/images/logo-mark.svg" alt="" width={40} height={40} aria-hidden="true" />
+      <article className="ticket-card relative mx-auto grid w-full max-w-[600px] grid-cols-[1fr_18%] overflow-hidden rounded-lg px-5 py-4 md:px-8 md:py-6">
+        <div className="flex min-w-0 flex-col pr-4">
+          <div className="mb-2 flex items-center gap-3 text-2xl font-bold leading-none md:text-[1.75rem]">
+            <Image src="/images/logo-mark.svg" alt="" width={40} height={40} className="h-8 w-8 md:h-10 md:w-10" aria-hidden="true" />
             <span>Coding Conf</span>
           </div>
 
-          <p className="mb-auto pl-[52px] text-sm text-neutral-300">
+          <p className="mb-auto pl-11 text-xs text-neutral-300 md:pl-[52px] md:text-sm">
             Jan 31, 2025 / Austin, TX
           </p>
 
@@ -41,12 +41,12 @@ export default function TicketDisplay({ data }: TicketDisplayProps) {
               alt={`${data.name} avatar`}
               width={65}
               height={65}
-              className="h-[52px] w-[52px] rounded-xl object-cover md:h-[65px] md:w-[65px]"
+              className="h-12 w-12 rounded-xl object-cover md:h-[65px] md:w-[65px]"
               unoptimized
             />
             <div className="min-w-0">
-              <p className="truncate text-xl font-medium md:text-2xl">{data.name}</p>
-              <div className="flex min-w-0 items-center gap-2 text-neutral-300">
+              <p className="truncate text-lg font-medium md:text-2xl">{data.name}</p>
+              <div className="flex min-w-0 items-center gap-2 text-sm text-neutral-300 md:text-base">
                 <Image src="/images/icon-github.svg" alt="" width={20} height={20} aria-hidden="true" />
                 <span className="truncate">{data.githubUsername}</span>
               </div>
@@ -54,7 +54,7 @@ export default function TicketDisplay({ data }: TicketDisplayProps) {
           </div>
         </div>
 
-        <p className="ticket-number self-center pl-3 text-xl text-neutral-300 md:text-[1.75rem]">
+        <p className="ticket-number place-self-center text-lg text-neutral-300 md:text-[1.75rem]">
           #01609
         </p>
       </article>

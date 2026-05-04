@@ -27,7 +27,7 @@
 }
 
 .ticket-card {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 600 / 280;
   background: url("/images/pattern-ticket.svg") no-repeat center center / contain;
 }
 
